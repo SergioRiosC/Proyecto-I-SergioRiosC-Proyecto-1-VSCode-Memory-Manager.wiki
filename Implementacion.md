@@ -11,10 +11,13 @@
 ## VSPtr
 > Estructura de datos que almacena un dato y su id. Esta es utilizada para gestionar la memoria mediante un garbage collector. 
 
-* Para la parte del servidor, se utilizaron `Sockets`, donde la biblioteca actúa como Cliente y el Servidor, contiene todas las funcionalidades requeridas, como remote memory y garbage collector.
 
 # Descripción de algoritmos desarrollados
 
 ## Garbage Collector
 
 > Este algoritmo se encarga de almacenar los VSPtr en una lista enlazada, la cual mantiene en sus nodos los datos  del VSPtr, además de asignarle una id y un contador de referencias llega a -1 (esto para evitar que un nodo recien creado se dereferencie antes de aumentar su contador) se libera la memoria del dato y del nodo, evitando memory leaks.
+
+## Servidor
+
+> Para este algoritmo, se utilizaron `Sockets`, donde la biblioteca actúa como Cliente y el Servidor, contiene todas las funcionalidades requeridas, como remote memory y garbage collector.
