@@ -15,6 +15,6 @@
 
 # Descripción de algoritmos desarrollados
 
-## Crear nuevo Vsptr
+## Garbage Collector
 
-> Este algoritmo inicia a la hora
+> Este algoritmo se encarga de almacenar los VSPtr en una lista enlazada, la cual mantiene en sus nodos los datos  del VSPtr, además de asignarle una id y un contador de referencias llega a -1 (esto para evitar que un nodo recien creado se dereferencie antes de aumentar su contador) se libera la memoria del dato y del nodo, evitando memory leaks.
