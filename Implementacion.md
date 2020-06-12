@@ -15,4 +15,6 @@
 
 # Descripción de algoritmos desarrollados
 
-## 
+## Crear nuevo Vsptr
+
+> Este algoritmo inicia a la hora
