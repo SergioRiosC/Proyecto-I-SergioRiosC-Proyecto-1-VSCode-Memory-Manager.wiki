@@ -1,0 +1,3 @@
+* Para lograr correr este proyecto, es necesario tener instalado `CMake` ya que es necesario compilar el programa con esta herramienta    
+* En cuanto a la organización del proyecto, se debe tener en cuenta la duración de ciertas partes del mismo, como por ejemplo, el garbage collector, el cual demandó más tiempo de lo previsto    
+* La creación de los VSPtr demandó investigar sobre temas como sobrecarga de operadores en c++ y asignacion de memeoria,esto consummipo tiempo valioso de proyecto
