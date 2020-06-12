@@ -1,1 +1,3 @@
-![Diagrama de clases](https://drive.google.com/file/d/103euHJZcXTMunYeBSU86BpqxKXlgX6o4/view?usp=sharing)
+Diagrama de clases
+   
+![](https://github.com/SergioRiosC/Proyecto-I-SergioRiosC-Proyecto-1-VSCode-Memory-Manager/blob/Server/Diagrama%20de%20Clases.png)
